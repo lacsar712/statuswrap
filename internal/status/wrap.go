@@ -12,7 +12,7 @@ func Wrap(op string, err error) error {
 	if err == nil {
 		return nil
 	}
-	return fmt.Errorf("%s: %v", op, err)
+	return fmt.Errorf("%s: %w", op, err)
 }
 
 // IsNotFound reports whether err is or wraps ErrNotFound.
